@@ -1,7 +1,7 @@
 {
   "name": "Warband",
-  "version_number": "2.0.1",
-  "website_url": "https://github.com/Felihens/Warband",
+  "version_number": "2.0.2",
+  "website_url": "https://github.com/AbsollKeeper/Warband",
   "description": "Persistent guild for you and your friends: invite once, guild chat, ally HUD (health, stamina, eitr, effects, weapon), silhouettes through walls, allies on Nav Compass, a map button to find them and item sending. Client-side.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2351"
